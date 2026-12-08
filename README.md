@@ -1514,3 +1514,28 @@ div.header:after {
     color: #7b5838;
 }
 ```
+
+## [agqt2027.svg](https://www.mathconf.org/agqt2027)
+
+```bash
+> svgpattern 'agqt2027' > agqt2027.svg
+```
+[![agqt2027.svg](agqt2027.svg)](agqt2027.svg)
+```css
+div.header {
+    background-color: #387e45;
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, .7), rgba(0, 0, 0, .21)),
+      url(https://mathconf.github.io/backgrounds/agqt2027.svg);
+}
+div.header:after {
+  display:none;
+}
+.nav > .menuselected > a,
+.nav > .menuselected > a:hover {
+    background-color: #387e45;
+}
+.nav a {
+    color: #387e45;
+}
+```
